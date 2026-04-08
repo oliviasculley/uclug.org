@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UCLUG - Upstate Carolina Linux Users Group</title>
+  <meta name="description" content="UCLUG is a group of Linux and Open Source Software enthusiasts in the Upstate of South Carolina. We meet monthly in Greenville, SC.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐧</text></svg>">
+</head>
+<body>
+
+  <nav class="nav" id="nav">
+    <div class="nav-inner container">
+      <a href="#" class="nav-logo">
+        <span class="logo-symbol">$</span> UCLUG
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" id="nav-toggle">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#meetings">Meetings</a></li>
+        <li><a href="#events">Past Events</a></li>
+        <li><a href="#connect">Connect</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="terminal-prompt">
+          <span class="prompt-user">user</span><span class="prompt-at">@</span><span class="prompt-host">uclug</span><span class="prompt-colon">:</span><span class="prompt-path">~</span><span class="prompt-dollar">$</span>
+          <span class="typed-text" id="typed-text"></span><span class="cursor">_</span>
+        </div>
+        <h1>Upstate Carolina<br>Linux Users Group</h1>
+        <p class="hero-sub">A community of Linux and Free/Open Source Software enthusiasts in the Upstate of South Carolina. Since <strong>1998</strong>.</p>
+        <div class="hero-actions">
+          <a href="#meetings" class="btn btn-primary">Next Meeting</a>
+          <a href="https://meet.jit.si/sclugs" class="btn btn-secondary" target="_blank" rel="noopener">Join Online</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="about" id="about">
+    <div class="container">
+      <h2 class="section-title">Who We Are</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>UCLUG meets on the <strong>second Tuesday of every month</strong> at 18:30 US Eastern Time. We're part of <strong>SCLUGs</strong> (South Carolina Linux Users Groups, alongside <a href="https://colalug.blogspot.com" target="_blank" rel="noopener">ColaLUG</a>) and a member group of <a href="https://hackgreenville.com" target="_blank" rel="noopener">HackGreenville</a>.</p>
+          <p>Our main focus is the Linux Operating System and Free/Libre Open Source Software (FLOSS), but we discuss many technology topics: desktop systems, enterprise platforms, programming, security, embedded devices, DevOps, networking, and administration.</p>
+        </div>
+        <div class="topic-cards">
+          <div class="topic-card"><span class="topic-icon">&#9881;</span> DevOps</div>
+          <div class="topic-card"><span class="topic-icon">&#128274;</span> Security</div>
+          <div class="topic-card"><span class="topic-icon">&#128187;</span> Desktop</div>
+          <div class="topic-card"><span class="topic-icon">&#9000;</span> Networking</div>
+          <div class="topic-card"><span class="topic-icon">&#128736;</span> Embedded</div>
+          <div class="topic-card"><span class="topic-icon">&#128214;</span> FLOSS</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="meetings" id="meetings">
+    <div class="container">
+      <h2 class="section-title">Meetings</h2>
+      <div class="meeting-grid">
+        <div class="meeting-card meeting-card-next">
+          <div class="meeting-badge">Next Meeting</div>
+          <h3>Linux Meetup</h3>
+          <div class="meeting-details">
+            <div class="meeting-detail">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              <span>Tuesday, April 14, 2026 &mdash; 6:30 PM ET</span>
+            </div>
+            <div class="meeting-detail">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>OpenWorks, 101 N Main St, Suite 302, Greenville, SC</span>
+            </div>
+            <div class="meeting-detail">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 10l4.553-2.276A1 1 0 0 1 21 8.618v6.764a1 1 0 0 1-1.447.894L15 14M3 8a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8z"/></svg>
+              <a href="https://meet.jit.si/sclugs" target="_blank" rel="noopener">Join via Jitsi</a>
+            </div>
+          </div>
+          <p class="meeting-note">Socializing and talks about Linux and related free and open source software.</p>
+        </div>
+
+        <div class="meeting-card">
+          <h3>Upcoming</h3>
+          <ul class="upcoming-list">
+            <li>
+              <span class="upcoming-date">May 12, 2026</span>
+              <span class="upcoming-label">Linux Meetup &mdash; 6:30 PM</span>
+            </li>
+            <li>
+              <span class="upcoming-date">Jun 9, 2026</span>
+              <span class="upcoming-label">Linux Meetup &mdash; 6:30 PM</span>
+            </li>
+          </ul>
+          <p class="meeting-note">Every 2nd Tuesday of the month at 6:30 PM ET.</p>
+        </div>
+
+        <div class="meeting-card">
+          <h3>Location</h3>
+          <p><strong>OpenWorks Coworking</strong><br>101 North Main St, Suite 302<br>3rd Floor, Greenville, SC 29601</p>
+          <p class="meeting-note">Enter from the 3rd floor breezeway of <a href="https://www.greenvillesc.gov/519/City-Garages-Lots?contentId=60b5d2b8-7f92-4b35-83c9-4dfc72f58dd1" target="_blank" rel="noopener">Richardson Street Garage</a>. <a href="https://joinopenworks.com/guest-access" target="_blank" rel="noopener">Guest access info.</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="events" id="events">
+    <div class="container">
+      <h2 class="section-title">Recent Events</h2>
+      <p class="section-sub">A look at what we've been talking about lately.</p>
+      <div class="events-timeline">
+
+        <div class="event-item">
+          <div class="event-date">Mar 2026</div>
+          <div class="event-content">
+            <h3>Linux From Scratch v2</h3>
+            <p>Part 2 of the series going through <a href="https://www.linuxfromscratch.org" target="_blank" rel="noopener">Linux From Scratch</a> as a group, led by Ben Francis. Jas Eckard kicked things off with a "Bash Today-AI-Learned" presentation.</p>
+          </div>
+        </div>
+
+        <div class="event-item">
+          <div class="event-date">Feb 2026</div>
+          <div class="event-content">
+            <h3>Linux From Scratch</h3>
+            <p>Starting a series of going through <a href="https://www.linuxfromscratch.org" target="_blank" rel="noopener">Linux From Scratch</a> as a group, thanks to Ben Francis.</p>
+          </div>
+        </div>
+
+        <div class="event-item">
+          <div class="event-date">Nov 2025</div>
+          <div class="event-content">
+            <h3>TMux / Mask</h3>
+            <p>Bill Seely demonstrated his tmux workflow &mdash; a "you don't have to know every key command to use a tool" talk. Jas Eckard presented on Mask.</p>
+          </div>
+        </div>
+
+        <div class="event-item">
+          <div class="event-date">Oct 2025</div>
+          <div class="event-content">
+            <h3>Hangout / Git Bisect / Mask</h3>
+            <p>An open hangout to talk Linux, with short demos on git bisect and Mask ready if the room wanted them.</p>
+          </div>
+        </div>
+
+        <div class="event-item">
+          <div class="event-date">Sep 2025</div>
+          <div class="event-content">
+            <h3>Practical Kubernetes</h3>
+            <p>Jeremy Nicoll gave a down-to-earth guide of Kubernetes and how it is used in conjunction with other technologies.</p>
+          </div>
+        </div>
+
+        <div class="event-item">
+          <div class="event-date">Aug 2025</div>
+          <div class="event-content">
+            <h3>Desktop Automation</h3>
+            <p>Jim Ciallella showed off his desktop automation hacks and invited others to share theirs.</p>
+          </div>
+        </div>
+
+        <div class="event-item">
+          <div class="event-date">Jul 2025</div>
+          <div class="event-content">
+            <h3>Linux Virtualization: A Tasting Tour</h3>
+            <p>Bill Jacqmein presented on Proxmox, VMM, and a touch of Kubevirt &mdash; covering virtualization from laptops to homelab.</p>
+          </div>
+        </div>
+
+      </div>
+      <div class="events-more">
+        <a href="https://mobilizon.us/@uclug" class="btn btn-secondary" target="_blank" rel="noopener">All Events on Mobilizon</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="connect" id="connect">
+    <div class="container">
+      <h2 class="section-title">Connect</h2>
+      <div class="connect-grid">
+        <a href="https://meet.jit.si/sclugs" class="connect-card" target="_blank" rel="noopener">
+          <div class="connect-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 10l4.553-2.276A1 1 0 0 1 21 8.618v6.764a1 1 0 0 1-1.447.894L15 14M3 8a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8z"/></svg>
+          </div>
+          <h3>Jitsi</h3>
+          <p>Join meetings live online</p>
+        </a>
+        <a href="https://groups.google.com/forum/#!forum/uclug" class="connect-card" target="_blank" rel="noopener">
+          <div class="connect-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <h3>Mailing List</h3>
+          <p>Google Groups forum</p>
+        </a>
+        <a href="https://mobilizon.us/@uclug" class="connect-card" target="_blank" rel="noopener">
+          <div class="connect-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          </div>
+          <h3>Mobilizon</h3>
+          <p>Events &amp; RSVP</p>
+        </a>
+        <a href="https://hackgreenville.com/orgs/upstate-carolina-linux-users-group-uclug" class="connect-card" target="_blank" rel="noopener">
+          <div class="connect-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h3>HackGreenville</h3>
+          <p>Community hub</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <p><span class="logo-symbol">$</span> UCLUG &mdash; Greenville, SC &mdash; Est. 1998</p>
+        <p class="footer-links">
+          <a href="https://hackgreenville.com/calendar-feed?orgs=60" target="_blank" rel="noopener">Calendar Feed</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Typing animation
+    const phrases = [
+      'echo "Welcome to UCLUG"',
+      'man linux',
+      'apt install community',
+      'ssh uclug@greenville',
+      'cat /etc/meetup.conf'
+    ];
+    let phraseIdx = 0, charIdx = 0, deleting = false;
+    const el = document.getElementById('typed-text');
+    function type() {
+      const phrase = phrases[phraseIdx];
+      if (!deleting) {
+        el.textContent = phrase.slice(0, ++charIdx);
+        if (charIdx === phrase.length) { deleting = true; setTimeout(type, 2000); return; }
+        setTimeout(type, 60 + Math.random() * 40);
+      } else {
+        el.textContent = phrase.slice(0, --charIdx);
+        if (charIdx === 0) { deleting = false; phraseIdx = (phraseIdx + 1) % phrases.length; setTimeout(type, 500); return; }
+        setTimeout(type, 30);
+      }
+    }
+    type();
+
+    // Mobile nav toggle
+    const toggle = document.getElementById('nav-toggle');
+    const links = document.getElementById('nav-links');
+    toggle.addEventListener('click', () => {
+      links.classList.toggle('open');
+      toggle.classList.toggle('open');
+    });
+    links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      links.classList.remove('open');
+      toggle.classList.remove('open');
+    }));
+
+    // Sticky nav background
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 50);
+    });
+  </script>
+
+</body>
+</html>
